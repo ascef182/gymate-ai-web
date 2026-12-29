@@ -38,6 +38,6 @@ jobs:
       - name: Build
         run: pnpm run build
         env:
-          NEXT_PUBLIC_API_URL: https://api.gymateai.caza-tech.com
-          NEXT_PUBLIC_BASE_URL: https://gymateai.caza-tech.com
-          NEXTAUTH_URL: https://gymateai.caza-tech.com
+          NEXT_PUBLIC_API_URL: https://example.com/backend
+          NEXT_PUBLIC_BASE_URL: https://example.com
+          API_ORIGIN: https://api.example.com
