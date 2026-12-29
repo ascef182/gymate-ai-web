@@ -12,8 +12,6 @@ Live demo: **[gymate-ai-web.vercel.app](https://gymate-ai-web.vercel.app)** · A
 
 > Built during the Full Stack Club bootcamp and extended on my own with tests and CI.
 
-<!-- Add 3 screenshots here: home, workout day, AI chat. Save them in docs/ and reference them as ![Home](docs/home.png) -->
-
 ## Features
 
 - **Google sign-in** with Better Auth, session checked on the server before each page renders
