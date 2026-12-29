@@ -8,7 +8,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)
 
-Live demo: **<!-- add the Vercel URL after deploy -->** · API: [gymate-ai-api](https://github.com/ascef182/gymate-ai-api)
+Live demo: **[gymate-ai-web.vercel.app](https://gymate-ai-web.vercel.app)** · API: [gymate-ai-api](https://github.com/ascef182/gymate-ai-api)
 
 > Built during the Full Stack Club bootcamp and extended on my own with tests and CI.
 
